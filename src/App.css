@@ -1,38 +1,84 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.banner1,
+.banner2,
+.banner3 {
+  width: 100%;
+  height: 500px;
   color: white;
+  background-image: linear-gradient(to bottom , rgba(0, 0, 0, 0.551) , rgba(0, 0, 0, 0.591)), url('./MobileStore/assests/banner.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 20px;
+}
+.carousel-item button{
+  padding: 10px 25px;
+  border: 1px solid white;
+  color: rgb(232, 223, 232);
+  background-color: transparent;
+}
+.carousel-item button:hover{
+  background-color: white;
+  color: rgb(50, 138, 179);
+  border: none;
+  border-radius: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+/* .shows{
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding: 20px 10px;
+}
+.show{
+  width: 20%;
+  float: left;
+  padding: 10px;
+}
+figure img{
+  width: 100%;
+} */
+
+form p{
+  color: red;
+  padding: 0 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.deledit{
+  width: 15%;
+}
+.deledit button{
+  margin-right: 10px;
+}
+aside{
+  text-align: center;
+  border-right: 1px solid grey;
+  padding: 50px 30px !important; 
+}
+aside button{
+  border: none;
+  width: 100%;
+  height: 50px;
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 18px;
+}
+.lapisbutton{
+  width: 100%;
+  height: 40px;
+  border: none;
+  padding: 10px;
+  background-color: rgb(194, 218, 237);
+}
+.lapDEbuttons button{
+  width: 80%;
+  height: 40px;
+  border: none;
 }
